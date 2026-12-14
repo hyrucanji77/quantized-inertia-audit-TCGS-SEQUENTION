@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "v4": {
+    "sha256": "a0a6e2caa98a1b5d4de9c4b50b81a8d7bbbdb044ece5468bd90056bfb61fb9ea",
+    "identical_summary_bytes": true,
+    "null_count": 129,
+    "n": 2500,
+    "size": 0.0516,
+    "threshold": 411.9892981705267
+  },
+  "current": {
+    "experiment": "bridge_synthetic_v6_new_run_2026-11-25",
+    "sha256": "1ecd2aaf1e97f7a593c062479b36255d9b542c7ccac6ba02e68720abac68e377",
+    "null_count": 128,
+    "n": 2500,
+    "size": 0.0512,
+    "threshold": 413.2652434087707
+  }
+}

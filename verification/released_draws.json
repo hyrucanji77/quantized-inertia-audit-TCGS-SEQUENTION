@@ -1,0 +1,50 @@
+{
+  "revision": "4333e9fbb437142ce14e01b9451719a79a0113e7",
+  "raw_url": "https://raw.githubusercontent.com/seratsaad/wb3d-gamma/4333e9fbb437142ce14e01b9451719a79a0113e7/posterior_samples.npz",
+  "git_blob_sha1": "9407c47f6292781902a729e8699827bf8176a2fc",
+  "sha256": "ac9cafe9005cef951a89e4211d64184b3667318455921c0feb00db5dea03cc68",
+  "quantiles": "linear",
+  "results": {
+    "baseline": {
+      "n": 12000,
+      "q16": 0.8094492177568576,
+      "q50": 0.9984393886793966,
+      "q84": 1.239507909918065,
+      "median_minus_plus": [
+        1.0,
+        0.19,
+        0.24
+      ],
+      "below_one": 6036,
+      "fraction_below_one": 0.503
+    },
+    "geometric_deprojection": {
+      "n": 12000,
+      "q16": 1.3750301264502074,
+      "q50": 1.557045777909835,
+      "q84": 1.7665834466329975,
+      "median_minus_plus": [
+        1.56,
+        0.18,
+        0.21
+      ],
+      "below_one": 5,
+      "fraction_below_one": 0.0004166666666666667
+    },
+    "geometric_rperp_exact": {
+      "n": 12000,
+      "q16": 1.4041444132994678,
+      "q50": 1.594029097171616,
+      "q84": 1.819981062445309,
+      "median_minus_plus": [
+        1.59,
+        0.19,
+        0.23
+      ],
+      "below_one": 0,
+      "fraction_below_one": 0.0
+    }
+  },
+  "published_summaries_reproduced": true,
+  "scope": "Comparison with released arrays. No refit or authentication of the generating run."
+}

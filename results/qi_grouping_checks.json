@@ -1,0 +1,79 @@
+{
+  "masses_solar": {
+    "A": 1.1055,
+    "B": 0.9373,
+    "P": 0.1221,
+    "AB_printed": 2.0429
+  },
+  "resolved_mass": 2.1649,
+  "lumped_along_AB_to_P": 0.8872055427251732,
+  "resolved_along_A_to_B": 0.0776941198207769,
+  "resolved_along_AB_to_P": -0.056399833710564,
+  "lumped_over_proxima_term_only": 15.730641109301615,
+  "exact_lower_bound": 0.0212942861102129,
+  "leading_orientation_envelope": [
+    0.021294286110212897,
+    0.1340939535313409
+  ],
+  "keplerian_reference": {
+    "period_years": 79.929,
+    "eccentricity": 0.5208,
+    "uniform_time_samples": 8192,
+    "mean_inner_periapsis_axis": -0.04046309760266062,
+    "mean_inner_transverse": -1.472230030972216e-20,
+    "analytic_mean_periapsis_axis": -0.04046309760266061
+  },
+  "samples_per_epsilon": 721,
+  "full_force_scans": [
+    {
+      "epsilon": 0.04,
+      "minimum": 0.0212942861102129,
+      "maximum": 0.1340939535313409,
+      "max_vector_error": 0.0001828360023781021,
+      "error_over_eps_squared": 0.11427250148631381
+    },
+    {
+      "epsilon": 0.02,
+      "minimum": 0.0212942861102129,
+      "maximum": 0.1340939535313409,
+      "max_vector_error": 4.5729085869319524e-05,
+      "error_over_eps_squared": 0.1143227146732988
+    },
+    {
+      "epsilon": 0.01,
+      "minimum": 0.0212942861102129,
+      "maximum": 0.1340939535313409,
+      "max_vector_error": 1.1433536046378683e-05,
+      "error_over_eps_squared": 0.11433536046378683
+    },
+    {
+      "epsilon": 0.005,
+      "minimum": 0.0212942861102129,
+      "maximum": 0.1340939535313409,
+      "max_vector_error": 2.858462907643481e-06,
+      "error_over_eps_squared": 0.11433851630573923
+    },
+    {
+      "epsilon": 0.0025,
+      "minimum": 0.0212942861102129,
+      "maximum": 0.1340939535313409,
+      "max_vector_error": 7.146206533956647e-07,
+      "error_over_eps_squared": 0.11433930454330635
+    },
+    {
+      "epsilon": 0.00125,
+      "minimum": 0.0212942861102129,
+      "maximum": 0.1340939535313409,
+      "max_vector_error": 1.7865547110872192e-07,
+      "error_over_eps_squared": 0.11433950150958203
+    }
+  ],
+  "error_ratios_on_halving_epsilon": [
+    3.9982431072555094,
+    3.999557589517828,
+    3.9998895965400156,
+    3.999972424615655,
+    3.99999310942332
+  ],
+  "scope": "Prescribed b=0 response per star. Illustrative geometry only."
+}

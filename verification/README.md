@@ -1,11 +1,34 @@
 # Numerical verification and provenance
 
-This directory contains numerical evidence for the V8 computational release.
+This directory contains numerical evidence for the V13 computational release.
 The primary executable programs are in [`code/`](../code/) and
 [`scripts/`](../scripts/). No manuscript source or source-diff verification is
 needed to run them.
 
-## Included records
+## V13 checks
+
+Run from the repository root on a working copy. The scripts use Python 3
+with the pinned dependencies in [requirements.txt](../requirements.txt).
+
+- [Reference checks](Reference_checks_v13.md) give page and figure locations.
+  [Source records](reference_check_v13.json) identify the editions and Git objects.
+  The source PDF names in that record refer to the source editions used for
+  comparison. Third-party papers are linked at their original locations.
+- `python3 verification/check_released_draws.py` checks the Git object ID of the
+  public posterior file and recomputes three sets of quantiles. Supply a local
+  file as the only argument for offline use. Compare standard output with
+  [released_draws.json](released_draws.json). The [input comparison](public_input_comparison.json)
+  records 540 matching fields for 36 ordered pairs.
+- `python3 verification/replay_v4.py` regenerates the archived three-channel
+  summary in a temporary directory and writes [three_channel_history.json](three_channel_history.json).
+  The August run redrew the bridge in each replicate and rejected 129 of 2,500
+  null trials. The fixed-bridge experiment rejected 128 of 2,500.
+- `python3 verification/verify_benchmarks.py` runs the scalar checks and all
+  three simulation designs in a temporary directory. It compares the results
+  with the archived outputs and writes [benchmark_comparison.json](benchmark_comparison.json).
+  Timestamps and environment metadata can differ on a new run.
+
+## Original simulation records
 
 | File or directory | Purpose |
 |---|---|

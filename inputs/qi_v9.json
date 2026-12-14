@@ -1,0 +1,18 @@
+{
+  "c_m_per_s": 299792458,
+  "theta_m": [2.7e26, 2.6e26, 8.8e26],
+  "theta_later_m": 8.8e26,
+  "GM_sun_nominal_m3_s2": 1.3271244e20,
+  "au_m": 149597870700,
+  "test_mass_per_star_kg": 1e30,
+  "G_SI": 6.67430e-11,
+  "gN_log10_SI": [-11,-10.1,-10,-9.5,-9.1,-9],
+  "omega_m": 0.307,
+  "redshifts": [0,0.5,0.9,1,2,2.3],
+  "gamma_rows_N_median_minus_plus": [[36,0.102,0.021,0.028],[34,0.042,0.024,0.027],[25,0.132,0.027,0.035],[23,0.057,0.031,0.035],[21,0.108,0.027,0.032]],
+  "pair_columns": ["journal_id","mass_A_solar","mass_B_solar","s_kau","v_sky_km_s","v_r_final_km_s","v_3d_km_s","v_esc_table3_km_s","vr_raw_km_s","vr_GR_CB_km_s","sigma_raw_km_s","sigma_GR_CB_km_s"],
+  "pairs": [[3,1.301,0.922,19.322,0.374,0.656,0.755,0.452,0.386,0.291,0.051,0.090],[59,1.100,1.080,5.786,0.389,-0.861,0.945,0.818,-0.901,0.040,0.015,0.040]],
+  "alcock_table1_z_a_lower_upper_1e-10_SI": [[0.503,1.990,0.085,0.086],[0.825,2.200,0.105,0.105],[1.047,2.571,0.114,0.110],[1.276,2.710,0.134,0.138]],
+  "relative_tolerance": 2e-12,
+  "display_rounding_tolerance_km_s": 0.0015
+}

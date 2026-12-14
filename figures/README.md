@@ -1,6 +1,6 @@
 # Figures
 
-All five figures for the V8 computational release are included. They are generated
+All five figures for the V13 computational release are included. They are generated
 from the stated scalar models or synthetic experiments and contain no new
 observational dataset.
 
@@ -23,7 +23,7 @@ against a separated alternative ensemble. The local power curve belongs to the
 partial-readability design, not the four-channel control.
 
 The earlier manuscript sources retained elsewhere in this repository have not
-been updated to V8. Figure numbering in those historical sources may differ from
+been updated to V13. Figure numbering in those historical sources may differ from
 the current companion manuscripts; use the filenames and experiment descriptions
 above to identify the computational outputs.
 

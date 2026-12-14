@@ -1,0 +1,118 @@
+{
+  "A": 9.8,
+  "units": "SI",
+  "susceptibility": "Normalized by multiplying by m. Illustrative isotropic extension only.",
+  "scales": [
+    {
+      "theta_m": 8.8e+26,
+      "a_Q": 2.04262540622004e-10,
+      "A_over_a_Q": 47977470417.03203,
+      "longitudinal_max": 5.210779097527255e-12,
+      "cases": [
+        {
+          "b": 0.0,
+          "force_per_mass_base": 9.799999999795737,
+          "longitudinal_excess": 0.0,
+          "transverse_excess": 2.0843116390434844e-11,
+          "max_abs_finite_difference_error": 1.085126842529348e-35
+        },
+        {
+          "b": 2.04262540622004e-10,
+          "force_per_mass_base": 9.799999999795737,
+          "longitudinal_excess": 4.344355008289937e-22,
+          "transverse_excess": 2.084311639000041e-11,
+          "max_abs_finite_difference_error": 1.0851268424841131e-35
+        },
+        {
+          "b": 0.98,
+          "force_per_mass_base": 9.799999999814307,
+          "longitudinal_excess": 1.7225716024823399e-12,
+          "transverse_excess": 1.8948287627632136e-11,
+          "max_abs_finite_difference_error": 8.967990434091313e-36
+        },
+        {
+          "b": 9.8,
+          "force_per_mass_base": 9.799999999897869,
+          "longitudinal_excess": 5.210779097527255e-12,
+          "transverse_excess": 1.0421558195108814e-11,
+          "max_abs_finite_difference_error": 2.7128171062526906e-36
+        },
+        {
+          "b": 98.0,
+          "force_per_mass_base": 9.79999999998143,
+          "longitudinal_excess": 1.7225716024823399e-12,
+          "transverse_excess": 1.8948287627309e-12,
+          "max_abs_finite_difference_error": 8.967990433632506e-38
+        },
+        {
+          "b": 980.0,
+          "force_per_mass_base": 9.799999999997977,
+          "longitudinal_excess": 2.0432424654450218e-13,
+          "transverse_excess": 2.0636748900994762e-13,
+          "max_abs_finite_difference_error": 1.063745556771287e-39
+        }
+      ]
+    },
+    {
+      "theta_m": 2.7e+26,
+      "a_Q": 6.657445768420871e-10,
+      "A_over_a_Q": 14720360241.589373,
+      "longitudinal_max": 1.6983280021770246e-11,
+      "cases": [
+        {
+          "b": 0.0,
+          "force_per_mass_base": 9.799999999334256,
+          "longitudinal_excess": 0.0,
+          "transverse_excess": 6.793312009054217e-11,
+          "max_abs_finite_difference_error": 3.5367097094841726e-35
+        },
+        {
+          "b": 6.657445768420871e-10,
+          "force_per_mass_base": 9.799999999334256,
+          "longitudinal_excess": 4.614908803982003e-21,
+          "transverse_excess": 6.793312008592726e-11,
+          "max_abs_finite_difference_error": 3.536709709003653e-35
+        },
+        {
+          "b": 0.98,
+          "force_per_mass_base": 9.799999999394778,
+          "longitudinal_excess": 5.614307445149476e-12,
+          "transverse_excess": 6.175738190011148e-11,
+          "max_abs_finite_difference_error": 2.922900586312813e-35
+        },
+        {
+          "b": 9.8,
+          "force_per_mass_base": 9.799999999667127,
+          "longitudinal_excess": 1.6983280021770246e-11,
+          "transverse_excess": 3.396656004411736e-11,
+          "max_abs_finite_difference_error": 8.84177427295962e-36
+        },
+        {
+          "b": 98.0,
+          "force_per_mass_base": 9.799999999939478,
+          "longitudinal_excess": 5.614307445149476e-12,
+          "transverse_excess": 6.175738189667891e-12,
+          "max_abs_finite_difference_error": 2.9229005858254338e-37
+        },
+        {
+          "b": 980.0,
+          "force_per_mass_base": 9.799999999993409,
+          "longitudinal_excess": 6.659456924416479e-13,
+          "transverse_excess": 6.726051493660688e-13,
+          "max_abs_finite_difference_error": 3.467022555409161e-39
+        }
+      ]
+    }
+  ],
+  "geometry": {
+    "peak_acceleration": 0.0001,
+    "samples": 4096,
+    "leading_change": 2.551020408163265e-10,
+    "exact_dc": 2.551020408113461e-10,
+    "first_harmonic": -4.003510429587801e-26,
+    "second_harmonic": 2.5510204080968597e-10,
+    "vertical_leakage_fraction": 1e-06,
+    "first_harmonic_with_leakage": 9.999999999609534e-11
+  },
+  "status": "PASS"
+}

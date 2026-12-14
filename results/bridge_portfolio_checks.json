@@ -1,0 +1,84 @@
+{
+  "rho_max": "1/4",
+  "derivative_only": [
+    {
+      "channels": 2,
+      "affine": false,
+      "additional_visible_dimensions": 0,
+      "D_tot": 8,
+      "D_ind": 18,
+      "ratio": "4/9",
+      "passes": false
+    },
+    {
+      "channels": 3,
+      "affine": false,
+      "additional_visible_dimensions": 0,
+      "D_tot": 8,
+      "D_ind": 27,
+      "ratio": "8/27",
+      "passes": false
+    },
+    {
+      "channels": 4,
+      "affine": false,
+      "additional_visible_dimensions": 0,
+      "D_tot": 8,
+      "D_ind": 36,
+      "ratio": "2/9",
+      "passes": true
+    }
+  ],
+  "nuisance_examples": [
+    {
+      "channels": 4,
+      "affine": false,
+      "additional_visible_dimensions": 1,
+      "D_tot": 9,
+      "D_ind": 36,
+      "ratio": "1/4",
+      "passes": true
+    },
+    {
+      "channels": 4,
+      "affine": false,
+      "additional_visible_dimensions": 2,
+      "D_tot": 10,
+      "D_ind": 36,
+      "ratio": "5/18",
+      "passes": false
+    }
+  ],
+  "affine": [
+    {
+      "channels": 2,
+      "affine": true,
+      "additional_visible_dimensions": 0,
+      "D_tot": 11,
+      "D_ind": 24,
+      "ratio": "11/24",
+      "passes": false
+    },
+    {
+      "channels": 3,
+      "affine": true,
+      "additional_visible_dimensions": 0,
+      "D_tot": 11,
+      "D_ind": 36,
+      "ratio": "11/36",
+      "passes": false
+    },
+    {
+      "channels": 4,
+      "affine": true,
+      "additional_visible_dimensions": 0,
+      "D_tot": 11,
+      "D_ind": 48,
+      "ratio": "11/48",
+      "passes": true
+    }
+  ],
+  "withheld_carriers_counted": 0,
+  "free_fall_atom_channel_counted": false,
+  "qualification": "The four carriers and separate transfer carrier require independent physical validation."
+}

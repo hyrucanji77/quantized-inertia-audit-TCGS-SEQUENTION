@@ -5,22 +5,25 @@ Henry Arellano-Peña · Nuevo Estándar Biotropical NEBIOT S.A.S., Bogotá, Colo
 
 Computational materials for two companion studies, released under CC BY 4.0.
 
-## Current computational release: V8 — 25 November 2026
+## Version 13 · 13 December 2026
 
-This release supplies the Python programs, frozen computational designs, numerical
-results, figures, and numerical verification records accompanying the V8 QI audit
-and conditional TCGS–SEQUENTION inertial-bridge companion. It includes the scalar
-closure and Cassini-proxy calculations, the original three-channel control, the
-partial-readability experiment with its local power curve, and the four-channel
-control with capacity conditional on the frozen channel ranges.
+**[Read the Quantized Inertia audit (PDF, 62 pages)](papers/Quantized_Inertia_Audit_v13.pdf)**
 
-**Manuscript version boundary.** The existing files under `manuscripts/`, including
-the LaTeX and BibTeX files, belong to the earlier repository release. They remain
-unchanged and are **not the manuscript sources for this V8 computational
-release**. This update does not add V8 LaTeX sources or Overleaf archives. The
-current computational definitions and numerical results are documented below and
-in the accompanying machine-readable records; older manuscript and changelog
-statements must be read in their historical version context.
+The PDF is the current audit. The files in `manuscripts/` belong to an earlier
+edition and remain unchanged. This release includes the numerical materials
+for the audit and the companion study.
+
+- [Audit inputs](inputs/) document the wide-binary sample, velocity conventions,
+  redshift bins and source versions. The [reference checks](verification/Reference_checks_v13.md)
+  cover the seven flagged citations and the public posterior samples.
+- [The resolved α Centauri calculation](results/qi_orbit_mean.json) gives
+  a norm of 0.06876 a_Q for the vector mean over an inner orbit at fixed
+  outer direction. Treating AB as one body gives 0.8872 a_Q in the same
+  zero-residual reduction. These are conditional predictions.
+- [The four-channel demonstration](results/bridge_four_channel_design.json)
+  has capacity ratio 8/36. The two three-channel designs remain controls.
+  The [laboratory calculation](results/bridge_support_checks.json) distinguishes
+  transverse and longitudinal response at the terrestrial operating point.
 
 The two studies have distinct evidentiary jurisdictions. The QI audit examines
 specified physical and mathematical claims independently of TCGS–SEQUENTION.
@@ -30,6 +33,15 @@ success does not establish a physical inertial mechanism or the governing source
 architecture.
 
 ## Contents
+
+The additional V13 checks use the following programs.
+
+- `scripts/qi_v9_checks.py` reproduces the tabulated audit calculations and the catalogue comparison.
+- `scripts/qi_pair_checks.py`, `scripts/qi_grouping_checks.py` and `scripts/qi_orbit_mean.py` cover unequal masses, grouping and the resolved orbit.
+- `code/bridge_field_checks.py`, `code/bridge_portfolio_checks.py` and `code/bridge_support_checks.py` cover field anisotropy, carrier counts and support acceleration.
+- [Verification instructions](verification/README.md) cover the published draws, the archived three-channel experiment and the simulation benchmarks.
+
+The original programs and outputs remain available below.
 
 | Path | Current contents |
 |---|---|
@@ -185,12 +197,33 @@ recorded in [`results/qi_scalar_cassini_check.json`](results/qi_scalar_cassini_c
 
 ## Reproducing the computations
 
-The recorded environment is CPython **3.12.14**, NumPy **2.3.5**, and Matplotlib
-**3.10.8**. NumPy and Matplotlib are the only third-party dependencies; the
+The original simulation environment used CPython **3.12.14**, NumPy **2.3.5**, and Matplotlib
+**3.10.8**. V13 was also checked on CPython 3.12.16. NumPy and Matplotlib are the only third-party dependencies; the
 scalar/Cassini check uses the Python standard library. Install the repository's
 [`requirements.txt`](requirements.txt) in a Python 3.12 environment.
 
-Run the following commands **from the repository root**:
+First check the downloaded files with `sha256sum --check SHA256SUMS.txt`.
+Use a working copy for reproduction because several programs regenerate files.
+Run these V13 checks from the repository root with assertions enabled.
+
+```bash
+python3 scripts/qi_v9_checks.py
+python3 scripts/qi_pair_checks.py
+python3 scripts/qi_grouping_checks.py
+python3 scripts/qi_orbit_mean.py
+python3 code/bridge_field_checks.py
+python3 code/bridge_portfolio_checks.py
+python3 code/bridge_support_checks.py
+python3 verification/replay_v4.py
+python3 verification/verify_benchmarks.py
+```
+
+The posterior check downloads the pinned public archive. Run
+`python3 verification/check_released_draws.py` or supply the path to a local
+copy of `posterior_samples.npz` as its only argument to run offline.
+
+To run the original simulation and plotting programs individually, use the
+following commands from the same directory.
 
 ```bash
 python3 scripts/qi_scalar_response.py

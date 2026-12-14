@@ -1,0 +1,23 @@
+{
+  "revision": "4333e9fbb437142ce14e01b9451719a79a0113e7",
+  "repository": "https://github.com/seratsaad/wb3d-gamma",
+  "blobs": {
+    "data/chae_2026_data.csv": {
+      "git_blob_sha1": "5a4e237646294dec5a66ccb0e7554bb4aacf5b7c",
+      "sha256": "3e73289e61a6621bd176f859fba8dfa8339ada321c263bc44649731e0d29f7d4"
+    },
+    "data/chae_2026_gaia.csv": {
+      "git_blob_sha1": "2dbb5811fc8f8c232dd0958aedc1c7c3c2b17202",
+      "sha256": "0ba1b9b42c89159c05e895d6c857ce7aacf6b2e4fb379241a6f3fc11ab467bd5"
+    },
+    "run_gamma_analysis.py": {
+      "git_blob_sha1": "ee0f397c29c42b665777ac40e5c4aa59d0de354a",
+      "sha256": "c1835639ac694b9459b4f770a575bbd756844449f187e9761f59160a3696d157"
+    }
+  },
+  "ordered_pairs": 36,
+  "projected_fields": 15,
+  "compared_cells": 540,
+  "match": true,
+  "limitation": "Released script and table consistency only. No posterior refit or authentication of the run that generated the published chains."
+}

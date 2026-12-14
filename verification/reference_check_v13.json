@@ -1,0 +1,257 @@
+{
+  "checked": "2026-12-13",
+  "records": {
+    "ChaeEtAl2026": {
+      "number": 42,
+      "paper": "Audit",
+      "registry_endpoint": "https://api.crossref.org/works/10.3847/1538-4357/aec134",
+      "DOI": "10.3847/1538-4357/aec134",
+      "title": [
+        "Detection of Gravitational Anomaly at Low Acceleration from a Highest-quality Sample of 36 Wide Binaries with Accurate 3D Velocities"
+      ],
+      "volume": "1013",
+      "issue": "1",
+      "page": "133",
+      "publisher": "American Astronomical Society",
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            9
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            9
+          ]
+        ]
+      }
+    },
+    "SaadTingPublished": {
+      "number": 43,
+      "paper": "Audit",
+      "registry_endpoint": "https://api.crossref.org/works/10.33232/001c.170182",
+      "DOI": "10.33232/001c.170182",
+      "title": [
+        "No Gravitational Anomaly in Wide Binaries from Forward Modeling of 3D Orbits"
+      ],
+      "volume": "9",
+      "publisher": "Maynooth University",
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            10
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            10
+          ]
+        ]
+      }
+    },
+    "Akeson2021": {
+      "number": 48,
+      "paper": "Audit",
+      "registry_endpoint": "https://api.crossref.org/works/10.3847/1538-3881/abfaff",
+      "DOI": "10.3847/1538-3881/abfaff",
+      "title": [
+        "Precision Millimeter Astrometry of the α Centauri AB System"
+      ],
+      "volume": "162",
+      "issue": "1",
+      "page": "14",
+      "publisher": "American Astronomical Society",
+      "published": {
+        "date-parts": [
+          [
+            2021,
+            6,
+            14
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2021,
+            6,
+            14
+          ]
+        ]
+      }
+    },
+    "CiocanMUSE": {
+      "number": 54,
+      "paper": "Audit",
+      "registry_endpoint": "https://api.crossref.org/works/10.1051/0004-6361/202659230",
+      "DOI": "10.1051/0004-6361/202659230",
+      "title": [
+        "MUSE-DARK"
+      ],
+      "subtitle": [
+        "III. The evolution of the radial acceleration relation at intermediate redshifts"
+      ],
+      "volume": "709",
+      "page": "L16",
+      "publisher": "EDP Sciences",
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            5
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            5,
+            19
+          ]
+        ]
+      }
+    },
+    "Alcock2026": {
+      "number": 55,
+      "paper": "Audit",
+      "registry_endpoint": "https://api.crossref.org/works/10.1093/mnras/stag1485",
+      "DOI": "10.1093/mnras/stag1485",
+      "title": [
+        "Is the acceleration scale of the radial acceleration relation tracking the cosmic expansion rate?"
+      ],
+      "volume": "551",
+      "issue": "4",
+      "article-number": "stag1485",
+      "publisher": "Oxford University Press (OUP)",
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            7
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            7
+          ]
+        ]
+      }
+    },
+    "Schutz2009": {
+      "number": 18,
+      "paper": "Bridge",
+      "registry_endpoint": "https://api.crossref.org/works/10.1017/CBO9780511984181",
+      "DOI": "10.1017/cbo9780511984181",
+      "title": [
+        "A First Course in General Relativity"
+      ],
+      "publisher": "Cambridge University Press",
+      "edition-number": "2",
+      "published": {
+        "date-parts": [
+          [
+            2009,
+            5,
+            14
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2012,
+            6,
+            5
+          ]
+        ]
+      }
+    }
+  },
+  "source_PDFs": {
+    "https://arxiv.org/pdf/2601.21728v5": {
+      "sha256": "d7e9aae966316f43acf0f74300cb3f1106074fa8b9b8aec0e44af0b3e6b7c606",
+      "included_pdf": "2601.21728v5.pdf"
+    },
+    "https://arxiv.org/pdf/2603.11015v2": {
+      "sha256": "a8673763f079c30b846d237aff627fee1a44296c334ad3dc9a05988fe23d2e03",
+      "included_pdf": "2603.11015v2.pdf"
+    },
+    "https://arxiv.org/pdf/2610.40388v2": {
+      "sha256": "ad1090bbd570be9173b81038450343e08bf1a1caf24084f275d2cad853d0624e",
+      "included_pdf": "2610.40388v2.pdf"
+    },
+    "https://arxiv.org/pdf/2104.10086": {
+      "sha256": "81787ec85c25e0c45c8ad10a0abca1c7f42c745ee77f9964aeda3274b59275cd",
+      "included_pdf": "2104.10086.pdf"
+    },
+    "https://arxiv.org/pdf/2604.22613v1": {
+      "sha256": "c4a97a051101862e0ce9d5b477641c560b6b07e8ee8d57b195429d320e9d7d1e",
+      "included_pdf": "2604.22613v1.pdf"
+    },
+    "https://arxiv.org/pdf/2609.38796": {
+      "sha256": "1e8a577520ae5c3dded85a9ecfee8f79cec383ac10b64f3f8a64d8f646d7f324",
+      "included_pdf": "2609.38796.pdf"
+    },
+    "https://iopscience.iop.org/article/10.3847/1538-4357/aec134/pdf": {
+      "sha256": "96bb85d1b4131d00ca9454c8f67274109a7320e278822889c2bc9b1dbca822bb",
+      "included_pdf": "Chae_2026_ApJ_1013_133.pdf"
+    },
+    "https://iopscience.iop.org/article/10.3847/1538-3881/abfaff/pdf": {
+      "sha256": "6338aeea12b1a11d4763092d3839a0a041517af15764d58b89805f9602eb249c",
+      "included_pdf": null
+    }
+  },
+  "software": {
+    "revision": "4333e9fbb437142ce14e01b9451719a79a0113e7",
+    "repository": "https://github.com/seratsaad/wb3d-gamma",
+    "blobs": {
+      "data/chae_2026_data.csv": {
+        "git_blob_sha1": "5a4e237646294dec5a66ccb0e7554bb4aacf5b7c",
+        "sha256": "3e73289e61a6621bd176f859fba8dfa8339ada321c263bc44649731e0d29f7d4"
+      },
+      "data/chae_2026_gaia.csv": {
+        "git_blob_sha1": "2dbb5811fc8f8c232dd0958aedc1c7c3c2b17202",
+        "sha256": "0ba1b9b42c89159c05e895d6c857ce7aacf6b2e4fb379241a6f3fc11ab467bd5"
+      },
+      "run_gamma_analysis.py": {
+        "git_blob_sha1": "ee0f397c29c42b665777ac40e5c4aa59d0de354a",
+        "sha256": "c1835639ac694b9459b4f770a575bbd756844449f187e9761f59160a3696d157"
+      },
+      "posterior_samples.npz": {
+        "git_blob_sha1": "9407c47f6292781902a729e8699827bf8176a2fc",
+        "sha256": "ac9cafe9005cef951a89e4211d64184b3667318455921c0feb00db5dea03cc68"
+      },
+      "README.md": {
+        "git_blob_sha1": "ab814e81e3595fdefa1dbb8c55fe71236c795a8e",
+        "sha256": "6e6e7f018e6fb945d54a42820c50def31019885806c6967453b119d36229dd68"
+      },
+      "data/README.md": {
+        "git_blob_sha1": "95d1a19e4ca972e1df582e0649576fbb1350f335",
+        "sha256": "8091bc7017399e80de3a4d8cea6385e9cd172278194fd5b5b30d9d32e9786371"
+      }
+    },
+    "ordered_pairs": 36,
+    "projected_fields": 15,
+    "compared_cells": 540,
+    "match": true,
+    "limitation": "Released script and table consistency only. No posterior refit or authentication of the run that generated the published chains."
+  }
+}

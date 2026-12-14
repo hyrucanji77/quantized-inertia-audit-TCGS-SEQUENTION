@@ -1,5 +1,14 @@
 # Changelog
 
+## V13 audit and computational release — 13 December 2026
+
+- Published the [V13 audit](papers/Quantized_Inertia_Audit_v13.pdf). Earlier manuscript sources remain unchanged.
+- Added the audit input tables, quantitative checks of the scalar laws and redshift fits, unequal-mass checks, and the resolved α Centauri calculation.
+- Added the companion's AQUAL and QUMOND comparison, four-carrier accounting and supported-carrier response checks.
+- Documented the seven source comparisons and added a script to verify all three public posterior summaries using the pinned Git object.
+- Preserved the V8 simulations, frozen arrays, numerical results and figures. Added the archived V4 comparison and a benchmark runner.
+- Updated the verification index and release checksums.
+
 ## V8 computational release — 25 November 2026
 
 This update publishes the computational materials accompanying the V8 audit and

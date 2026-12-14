@@ -1,0 +1,170 @@
+{
+  "qi_scalar_cassini_check": {
+    "byte_identical": true,
+    "sha256": "f9327adb31a5c67456fa74c8d8c08c3349828fdc8a692762bad1eea2b5711719"
+  },
+  "bridge_partial_local_design": {
+    "byte_identical": true,
+    "sha256": "6b867e8c7eb95031016f6e137c73c5e2c221e4cfc8a6db03f5988acc0acfa354"
+  },
+  "bridge_four_channel_design": {
+    "byte_identical": true,
+    "sha256": "d5997d0a79ccc088d8b9e342d5867517f786ab3e8a8c796280bcc06bab5e576b"
+  },
+  "synthetic_results": {
+    "metadata_only": {
+      "software": {
+        "archived": {
+          "python": "3.12.14",
+          "numpy": "2.3.5",
+          "matplotlib": "3.10.8",
+          "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+          "python_implementation": "CPython"
+        },
+        "regenerated": {
+          "python": "3.12.16",
+          "numpy": "2.3.5",
+          "matplotlib": "3.10.8",
+          "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+          "python_implementation": "CPython"
+        }
+      }
+    },
+    "rank_14": {
+      "rank": 164,
+      "absolute_differences": {
+        "singular_values": 0.0,
+        "rank_tolerance": 0.0,
+        "smallest_retained_singular_value": 0.0,
+        "largest_discarded_singular_value": 0.0
+      }
+    },
+    "rank_18": {
+      "rank": 196,
+      "absolute_differences": {
+        "singular_values": 8.526512829121202e-14,
+        "rank_tolerance": 2.0194839173657902e-27,
+        "smallest_retained_singular_value": 1.6653345369377348e-16,
+        "largest_discarded_singular_value": 6.069911536766257e-17
+      }
+    },
+    "threshold": 413.2652434087707,
+    "all_replicate_statistics_identical": true,
+    "capacity": {
+      "visible": 8,
+      "conditional_independent": 27,
+      "ratio": 0.2962962962962963,
+      "passes_0p25": false
+    }
+  },
+  "partial_local_results": {
+    "metadata_only": {
+      "software": {
+        "archived": {
+          "python": "3.12.14",
+          "numpy": "2.3.5",
+          "matplotlib": "3.10.8",
+          "platform": "Linux-6.18.57-x86_64-with-glibc2.41"
+        },
+        "regenerated": {
+          "python": "3.12.16",
+          "numpy": "2.3.5",
+          "matplotlib": "3.10.8",
+          "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+        }
+      }
+    },
+    "threshold": 15.351741902728547,
+    "all_replicate_statistics_identical": true,
+    "capacity": {
+      "visible": 16,
+      "conditional_independent": 27,
+      "ratio": 0.5925925925925926,
+      "passes_0p25": false
+    }
+  },
+  "portfolio_ranks": {
+    "metadata_only": {},
+    "rank_14": {
+      "rank": 164,
+      "absolute_differences": {
+        "singular_values": 0.0,
+        "rank_tolerance": 0.0,
+        "smallest_retained_singular_value": 0.0,
+        "largest_discarded_singular_value": 0.0
+      }
+    },
+    "rank_18": {
+      "rank": 196,
+      "absolute_differences": {
+        "singular_values": 8.526512829121202e-14,
+        "rank_tolerance": 2.0194839173657902e-27,
+        "smallest_retained_singular_value": 1.6653345369377348e-16,
+        "largest_discarded_singular_value": 6.069911536766257e-17
+      }
+    }
+  },
+  "four_channel_results": {
+    "metadata_only": {
+      "software": {
+        "archived": {
+          "python": "3.12.14",
+          "python_implementation": "CPython",
+          "numpy": "2.3.5",
+          "matplotlib": "3.10.8",
+          "platform": "Linux-6.18.57-x86_64-with-glibc2.41"
+        },
+        "regenerated": {
+          "python": "3.12.16",
+          "python_implementation": "CPython",
+          "numpy": "2.3.5",
+          "matplotlib": "3.10.8",
+          "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+        }
+      },
+      "script_sha256": {
+        "archived": "92c9bdc03b763f630ab2859036a71aca1bd890d30eb754230efe6d3636313a1c",
+        "regenerated": "f5b886df757aec5f67d1aa34444c4ff94c1b94e6ecb0977c8b81c25df441b76b"
+      },
+      "simulation_started_utc": {
+        "archived": "2026-11-25T20:19:54.371777+00:00",
+        "regenerated": "2026-12-14T01:44:28.215420+00:00"
+      },
+      "simulation_completed_utc": {
+        "archived": "2026-11-25T20:19:56.525924+00:00",
+        "regenerated": "2026-12-14T01:44:31.317813+00:00"
+      }
+    },
+    "array_validation": {
+      "relative_tolerance": 2e-12,
+      "absolute_tolerance": 2e-12,
+      "saved_arrays_used_for_simulation": true,
+      "maximum_absolute_differences_by_array": {
+        "P_out": 0.0,
+        "P_in": 0.0,
+        "K_true": 0.0,
+        "truth_left_orientation": 0.0,
+        "truth_right_orientation": 0.0,
+        "common_physical_kernels": 0.0
+      }
+    },
+    "null_evaluation": {
+      "rejections": 118,
+      "N": 2500
+    },
+    "alternative_evaluation": {
+      "rejections": 2500,
+      "N": 2500
+    },
+    "verified_replicate_arrays": 18,
+    "threshold": 537.750509959698,
+    "all_replicate_statistics_identical": true,
+    "capacity": {
+      "visible": 8,
+      "conditional_independent": 36,
+      "ratio": 0.2222222222222222,
+      "passes_0p25": true
+    }
+  },
+  "status": "PASS"
+}
